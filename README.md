@@ -101,8 +101,8 @@ smartlearn/
 ### 🔹 1. Clone Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/smartlearn.git
-cd smartlearn
+git clone https://github.com/sananmalik/smartLearn-AI.git
+cd smartLearn-AI
 ```
 
 ---
